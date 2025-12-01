@@ -1,0 +1,44 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    font-size: xx-large;
+    font-weight: 800;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 2px solid black;
+    justify-content: space-around;
+    padding: 40px 20px 40px 20px;
+    background-color: rgb(57, 57, 96);
+    color: beige;
+    width: 600px;
+    border-radius: 15px;
+    text-align: center;
+}
+button{
+    background: transparent;
+    color: azure;
+    border: 1px solid white;
+    width: 30px;
+    height: 30px;
+    border-radius: 4px;
+}
+p{
+    width: 150px;
+    height: 100px;
+    background: black;
+    border-radius: 10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 80px;
+    padding: 20px 30px;
+
+}
+h2{
+    margin-top: 0px;
+}
+.btn{
+    color: black;
+    background: blue;
+    color: blanchedalmond;
+}
